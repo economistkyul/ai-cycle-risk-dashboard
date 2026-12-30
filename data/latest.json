@@ -1,127 +1,127 @@
 {
-  "generated_at_utc": "2026-12-29T04:48:20.541964+00:00",
-  "reference_date": "2026-12-28",
+  "generated_at_utc": "2026-12-30T03:39:05.975800+00:00",
+  "reference_date": "2026-12-29",
   "latest": {
     "3m": {
       "series_id": "DGS3MO",
       "label": "3M Treasury",
-      "date": "2026-12-24",
-      "value": 4.46,
-      "age_days_vs_latest": 4
+      "date": "2026-12-28",
+      "value": 4.5,
+      "age_days_vs_latest": 1
     },
     "2y": {
       "series_id": "DGS2",
       "label": "2Y Treasury",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 4.85,
-      "age_days_vs_latest": 4
+      "age_days_vs_latest": 1
     },
     "10y": {
       "series_id": "DGS10",
       "label": "10Y Treasury",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 5.04,
-      "age_days_vs_latest": 4
+      "age_days_vs_latest": 1
     },
     "30y": {
       "series_id": "DGS30",
       "label": "30Y Treasury",
-      "date": "2026-12-24",
-      "value": 5.43,
-      "age_days_vs_latest": 4
+      "date": "2026-12-28",
+      "value": 5.44,
+      "age_days_vs_latest": 1
     },
     "real10y": {
       "series_id": "DFII10",
       "label": "10Y TIPS real yield",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 2.87,
-      "age_days_vs_latest": 4
+      "age_days_vs_latest": 1
     },
     "breakeven10y": {
       "series_id": "T10YIE",
       "label": "10Y breakeven inflation",
-      "date": "2026-12-28",
-      "value": 2.17,
+      "date": "2026-12-29",
+      "value": 2.18,
       "age_days_vs_latest": 0
     },
     "term_premium": {
       "series_id": "THREEFYTP10",
       "label": "10Y Term Premium",
-      "date": "2026-12-18",
-      "value": 0.8779,
-      "age_days_vs_latest": 10
+      "date": "2026-12-24",
+      "value": 0.8966,
+      "age_days_vs_latest": 5
     },
     "fed_upper": {
       "series_id": "DFEDTARU",
       "label": "Fed target upper",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "value": 4.25,
       "age_days_vs_latest": 0
     },
     "fed_lower": {
       "series_id": "DFEDTARL",
       "label": "Fed target lower",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "value": 4.0,
       "age_days_vs_latest": 0
     },
     "ig_oas": {
       "series_id": "BAMLC0A0CM",
       "label": "US IG OAS",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 96.0,
-      "age_days_vs_latest": 4
+      "age_days_vs_latest": 1
     },
     "hy_oas": {
       "series_id": "BAMLH0A0HYM2",
       "label": "US HY OAS",
-      "date": "2026-12-24",
-      "value": 353.0,
-      "age_days_vs_latest": 4
+      "date": "2026-12-28",
+      "value": 352.0,
+      "age_days_vs_latest": 1
     }
   },
   "changes": {
     "3m": {
-      "1d_bp": 0.0,
-      "5d_bp": 6.0,
-      "10d_bp": 10.0,
-      "20d_bp": 12.0
+      "1d_bp": 4.0,
+      "5d_bp": 8.0,
+      "10d_bp": 13.0,
+      "20d_bp": 15.0
     },
     "2y": {
-      "1d_bp": -1.0,
+      "1d_bp": 0.0,
       "5d_bp": 4.0,
-      "10d_bp": 7.0,
-      "20d_bp": 24.0
+      "10d_bp": 11.0,
+      "20d_bp": 16.0
     },
     "10y": {
-      "1d_bp": 1.0,
-      "5d_bp": 5.0,
-      "10d_bp": 11.0,
-      "20d_bp": 19.0
+      "1d_bp": 0.0,
+      "5d_bp": 6.0,
+      "10d_bp": 16.0,
+      "20d_bp": 10.0
     },
     "30y": {
       "1d_bp": 1.0,
-      "5d_bp": 5.0,
-      "10d_bp": 13.0,
-      "20d_bp": 19.0
+      "5d_bp": 7.0,
+      "10d_bp": 18.0,
+      "20d_bp": 11.0
     },
     "real10y": {
-      "1d_bp": 1.0,
-      "5d_bp": 1.0,
-      "10d_bp": 7.0,
-      "20d_bp": 14.0
-    },
-    "breakeven10y": {
       "1d_bp": 0.0,
       "5d_bp": 3.0,
       "10d_bp": 8.0,
-      "20d_bp": 2.0
+      "20d_bp": 8.0
+    },
+    "breakeven10y": {
+      "1d_bp": 1.0,
+      "5d_bp": 3.0,
+      "10d_bp": 10.0,
+      "20d_bp": 3.0
     },
     "term_premium": {
-      "1d_bp": 0.9,
-      "5d_bp": 3.0,
-      "10d_bp": -2.7,
-      "20d_bp": -5.5
+      "1d_bp": -0.2,
+      "5d_bp": 2.8,
+      "10d_bp": 2.8,
+      "20d_bp": 5.5
     },
     "fed_upper": {
       "1d_bp": 0.0,
@@ -137,40 +137,40 @@
     },
     "ig_oas": {
       "1d_bp": 0.0,
-      "5d_bp": -3.0,
-      "10d_bp": -1.0,
-      "20d_bp": -3.0
+      "5d_bp": -1.0,
+      "10d_bp": -3.0,
+      "20d_bp": -1.0
     },
     "hy_oas": {
-      "1d_bp": -2.0,
-      "5d_bp": -18.0,
-      "10d_bp": -23.0,
-      "20d_bp": -24.0
+      "1d_bp": -1.0,
+      "5d_bp": -13.0,
+      "10d_bp": -28.0,
+      "20d_bp": -16.0
     }
   },
   "curves": {
     "2s10s": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value_bp": 19.0,
-      "1d_change_bp": 2.0,
-      "5d_change_bp": 1.0,
-      "10d_change_bp": 4.0,
-      "20d_change_bp": -5.0
+      "1d_change_bp": 0.0,
+      "5d_change_bp": 2.0,
+      "10d_change_bp": 5.0,
+      "20d_change_bp": -6.0
     },
     "3m10y": {
-      "date": "2026-12-24",
-      "value_bp": 58.0,
-      "1d_change_bp": 1.0,
-      "5d_change_bp": -1.0,
-      "10d_change_bp": 1.0,
-      "20d_change_bp": 7.0
+      "date": "2026-12-28",
+      "value_bp": 54.0,
+      "1d_change_bp": -4.0,
+      "5d_change_bp": -2.0,
+      "10d_change_bp": 3.0,
+      "20d_change_bp": -5.0
     },
     "2s30s": {
-      "date": "2026-12-24",
-      "value_bp": 58.0,
-      "1d_change_bp": 2.0,
-      "5d_change_bp": 1.0,
-      "10d_change_bp": 6.0,
+      "date": "2026-12-28",
+      "value_bp": 59.0,
+      "1d_change_bp": 1.0,
+      "5d_change_bp": 3.0,
+      "10d_change_bp": 7.0,
       "20d_change_bp": -5.0
     }
   },
@@ -199,8 +199,8 @@
       "interpretation": "30년물이 높은 수준입니다. 5.50~5.75% 접근 여부를 봅니다."
     },
     "real10y": {
-      "status": "관찰",
-      "interpretation": "실질금리가 완만하게 상승하고 있습니다."
+      "status": "안정",
+      "interpretation": "실질금리의 급격한 상승 신호는 아직 없습니다."
     },
     "term_premium": {
       "status": "안정",
@@ -235,8 +235,8 @@
     "drivers": []
   },
   "summary": [
-    "커브: 2s10s +19bp, 5D +1bp → 현재는 역전보다 스티프닝 쪽입니다.",
-    "롱엔드: 30Y 5.43%, 20D +19bp → 5.75% 절대 경계선 아래지만 장기금리 상승속도를 계속 봅니다.",
-    "신용: IG 96bp / HY 353bp → 신용 경고선이 작동 중입니다."
+    "커브: 2s10s +19bp, 5D +2bp → 현재는 역전보다 스티프닝 쪽입니다.",
+    "롱엔드: 30Y 5.44%, 20D +11bp → 5.75% 절대 경계선 아래지만 장기금리 상승속도를 계속 봅니다.",
+    "신용: IG 96bp / HY 352bp → 신용 경고선이 작동 중입니다."
   ]
 }
